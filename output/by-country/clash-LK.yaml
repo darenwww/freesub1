@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇱🇰 LK 01 - zxdd
   type: vless
-  server: 104.18.30.133
+  server: 172.64.150.28
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -32,7 +32,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 03 - zxdd
   type: vless
-  server: support.zoom.us
+  server: 172.64.154.211
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -45,7 +45,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 04 - zxdd
   type: vless
-  server: 170.114.46.6
+  server: 188.114.98.0
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -71,7 +71,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 06 - zxdd
   type: vless
-  server: 170.114.46.6
+  server: support.zoom.us
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -84,7 +84,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 07 - zxdd
   type: vless
-  server: 170.114.45.6
+  server: 170.114.46.6
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -97,7 +97,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 08 - zxdd
   type: vless
-  server: support.zoom.us
+  server: 104.18.30.133
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -110,7 +110,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 09 - zxdd
   type: vless
-  server: 170.114.45.6
+  server: support.zoom.us
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -124,6 +124,123 @@ proxies:
 - name: 🇱🇰 LK 10 - zxdd
   type: vless
   server: 170.114.45.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 11 - zxdd
+  type: vless
+  server: 170.114.46.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 12 - zxdd
+  type: vless
+  server: 104.18.37.228
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 13 - zxdd
+  type: vless
+  server: 104.18.41.190
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 14 - zxdd
+  type: vless
+  server: 172.64.146.66
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 15 - zxdd
+  type: vless
+  server: 170.114.45.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 16 - zxdd
+  type: vless
+  server: 170.114.46.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 17 - zxdd
+  type: vless
+  server: 104.18.33.45
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 18 - zxdd
+  type: vless
+  server: support.zoom.us
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 19 - zxdd
+  type: vless
+  server: 172.64.155.209
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -149,6 +266,15 @@ proxy-groups:
   - 🇱🇰 LK 08 - zxdd
   - 🇱🇰 LK 09 - zxdd
   - 🇱🇰 LK 10 - zxdd
+  - 🇱🇰 LK 11 - zxdd
+  - 🇱🇰 LK 12 - zxdd
+  - 🇱🇰 LK 13 - zxdd
+  - 🇱🇰 LK 14 - zxdd
+  - 🇱🇰 LK 15 - zxdd
+  - 🇱🇰 LK 16 - zxdd
+  - 🇱🇰 LK 17 - zxdd
+  - 🇱🇰 LK 18 - zxdd
+  - 🇱🇰 LK 19 - zxdd
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -164,5 +290,14 @@ proxy-groups:
   - 🇱🇰 LK 08 - zxdd
   - 🇱🇰 LK 09 - zxdd
   - 🇱🇰 LK 10 - zxdd
+  - 🇱🇰 LK 11 - zxdd
+  - 🇱🇰 LK 12 - zxdd
+  - 🇱🇰 LK 13 - zxdd
+  - 🇱🇰 LK 14 - zxdd
+  - 🇱🇰 LK 15 - zxdd
+  - 🇱🇰 LK 16 - zxdd
+  - 🇱🇰 LK 17 - zxdd
+  - 🇱🇰 LK 18 - zxdd
+  - 🇱🇰 LK 19 - zxdd
 rules:
 - MATCH,PROXIES
