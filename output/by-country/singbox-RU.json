@@ -6,14 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇹 LT 01 - zxdd"
+        "🇷🇺 俄罗斯 (Russia) 01 - zxdd",
+        "🇷🇺 俄罗斯 (Russia) 02 - zxdd",
+        "🇷🇺 俄罗斯 (Russia) 03 - zxdd"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇹 LT 01 - zxdd"
+        "🇷🇺 俄罗斯 (Russia) 01 - zxdd",
+        "🇷🇺 俄罗斯 (Russia) 02 - zxdd",
+        "🇷🇺 俄罗斯 (Russia) 03 - zxdd"
       ],
       "url": "https://www.google.com/generate_204"
     },
