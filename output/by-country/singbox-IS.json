@@ -6,16 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇩 BD 01 - zxdd",
-        "🇧🇩 BD 02 - zxdd"
+        "🇮🇸 IS 01 - zxdd"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇩 BD 01 - zxdd",
-        "🇧🇩 BD 02 - zxdd"
+        "🇮🇸 IS 01 - zxdd"
       ],
       "url": "https://www.google.com/generate_204"
     },
