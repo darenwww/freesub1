@@ -6,14 +6,28 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇵 NP 01 - zxdd"
+        "🇳🇵 NP 01 - zxdd",
+        "🇳🇵 NP 02 - zxdd",
+        "🇳🇵 NP 03 - zxdd",
+        "🇳🇵 NP 04 - zxdd",
+        "🇳🇵 NP 05 - zxdd",
+        "🇳🇵 NP 06 - zxdd",
+        "🇳🇵 NP 07 - zxdd",
+        "🇳🇵 NP 08 - zxdd"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇵 NP 01 - zxdd"
+        "🇳🇵 NP 01 - zxdd",
+        "🇳🇵 NP 02 - zxdd",
+        "🇳🇵 NP 03 - zxdd",
+        "🇳🇵 NP 04 - zxdd",
+        "🇳🇵 NP 05 - zxdd",
+        "🇳🇵 NP 06 - zxdd",
+        "🇳🇵 NP 07 - zxdd",
+        "🇳🇵 NP 08 - zxdd"
       ],
       "url": "https://www.google.com/generate_204"
     },

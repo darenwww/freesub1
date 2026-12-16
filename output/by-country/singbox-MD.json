@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇲🇩 MD 01 - zxdd",
+        "🇲🇩 MD 02 - zxdd",
+        "🇲🇩 MD 03 - zxdd",
+        "🇲🇩 MD 04 - zxdd"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇲🇩 MD 01 - zxdd",
+        "🇲🇩 MD 02 - zxdd",
+        "🇲🇩 MD 03 - zxdd",
+        "🇲🇩 MD 04 - zxdd"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
