@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇧🇩 BD 01 - zxdd",
+        "🇧🇩 BD 02 - zxdd",
+        "🇧🇩 BD 03 - zxdd",
+        "🇧🇩 BD 04 - zxdd",
+        "🇧🇩 BD 05 - zxdd",
+        "🇧🇩 BD 06 - zxdd",
+        "🇧🇩 BD 07 - zxdd",
+        "🇧🇩 BD 08 - zxdd",
+        "🇧🇩 BD 09 - zxdd"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇧🇩 BD 01 - zxdd",
+        "🇧🇩 BD 02 - zxdd",
+        "🇧🇩 BD 03 - zxdd",
+        "🇧🇩 BD 04 - zxdd",
+        "🇧🇩 BD 05 - zxdd",
+        "🇧🇩 BD 06 - zxdd",
+        "🇧🇩 BD 07 - zxdd",
+        "🇧🇩 BD 08 - zxdd",
+        "🇧🇩 BD 09 - zxdd"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
