@@ -6,14 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇯🇵 日本 (Japan) 01 (家宽) - zxdd"
+        "🌐 其他地区 (Other) 01 - zxdd",
+        "🌐 其他地区 (Other) 02 - zxdd"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇯🇵 日本 (Japan) 01 (家宽) - zxdd"
+        "🌐 其他地区 (Other) 01 - zxdd",
+        "🌐 其他地区 (Other) 02 - zxdd"
       ],
       "url": "https://www.google.com/generate_204"
     },
