@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇻🇳 VN 01 (家宽) - zxdd"
+        "🇦🇱 AL 01 - zxdd",
+        "🇦🇱 AL 02 - zxdd",
+        "🇦🇱 AL 03 - zxdd",
+        "🇦🇱 AL 04 - zxdd"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇻🇳 VN 01 (家宽) - zxdd"
+        "🇦🇱 AL 01 - zxdd",
+        "🇦🇱 AL 02 - zxdd",
+        "🇦🇱 AL 03 - zxdd",
+        "🇦🇱 AL 04 - zxdd"
       ],
       "url": "https://www.google.com/generate_204"
     },

@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇳🇵 NP 02 - zxdd
   type: vmess
   server: 147.136.86.6
@@ -25,11 +25,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇳🇵 NP 03 - zxdd
   type: vmess
-  server: 147.136.86.6
-  port: 11371
+  server: 147.136.86.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -58,72 +58,6 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇳🇵 NP 06 - zxdd
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇳🇵 NP 07 - zxdd
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 08 - zxdd
-  type: vmess
-  server: 147.136.86.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 09 - zxdd
-  type: vmess
-  server: 147.136.86.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 10 - zxdd
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇳🇵 NP 11 - zxdd
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
 proxy-groups:
 - name: PROXIES
@@ -135,12 +69,6 @@ proxy-groups:
   - 🇳🇵 NP 03 - zxdd
   - 🇳🇵 NP 04 - zxdd
   - 🇳🇵 NP 05 - zxdd
-  - 🇳🇵 NP 06 - zxdd
-  - 🇳🇵 NP 07 - zxdd
-  - 🇳🇵 NP 08 - zxdd
-  - 🇳🇵 NP 09 - zxdd
-  - 🇳🇵 NP 10 - zxdd
-  - 🇳🇵 NP 11 - zxdd
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -151,11 +79,5 @@ proxy-groups:
   - 🇳🇵 NP 03 - zxdd
   - 🇳🇵 NP 04 - zxdd
   - 🇳🇵 NP 05 - zxdd
-  - 🇳🇵 NP 06 - zxdd
-  - 🇳🇵 NP 07 - zxdd
-  - 🇳🇵 NP 08 - zxdd
-  - 🇳🇵 NP 09 - zxdd
-  - 🇳🇵 NP 10 - zxdd
-  - 🇳🇵 NP 11 - zxdd
 rules:
 - MATCH,PROXIES
