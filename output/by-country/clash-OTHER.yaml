@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - zxdd
   type: vless
-  server: 172.67.74.177
+  server: 104.26.14.111
   port: 8443
   uuid: 75689fde-9424-4005-aece-5718bb202b8a
   udp: true
@@ -19,36 +19,74 @@ proxies:
     headers:
       Host: lfk45ky1.zibayeman.com
 - name: 🌐 其他地区 (Other) 02 - zxdd
-  type: vmess
-  server: 188.114.99.137
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 172.67.74.177
+  port: 8443
+  uuid: 75689fde-9424-4005-aece-5718bb202b8a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: lfk45ky1.zibayeman.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: lfk45ky1.zibayeman.com
+- name: 🌐 其他地区 (Other) 03 - zxdd
+  type: vless
+  server: 104.27.110.37
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-7bac159e3b40
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: web-app-ji3j1z.app-wuuhuw.workers.dev
+  network: ws
+  ws-opts:
+    path: /api/ws
+    headers:
+      Host: web-app-ji3j1z.app-wuuhuw.workers.dev
+- name: 🌐 其他地区 (Other) 04 - zxdd
+  type: vless
+  server: 104.18.109.147
+  port: 2052
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /ws
+    path: /Telegram-XV2ry2?ed=2048
     headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 03 - zxdd
-  type: vmess
-  server: US032024.ssgreen.org
+      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+- name: 🌐 其他地区 (Other) 05 - zxdd
+  type: vless
+  server: 172.67.160.192
   port: 443
-  uuid: 124b31ea-42e6-44cd-9f8a-460c1c681a18
-  alterId: 0
-  cipher: auto
+  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: US032024.ssgreen.org
+  servername: nuclear.us.kg
   network: ws
   ws-opts:
-    path: /wes
+    path: /free/103.101.153.32:443
     headers:
-      Host: US032024.ssgreen.org
+      Host: nuclear.us.kg
+- name: 🌐 其他地区 (Other) 06 - zxdd
+  type: vless
+  server: 104.21.14.232
+  port: 443
+  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: nuclear.us.kg
+  network: ws
+  ws-opts:
+    path: /free/1.226.227.169:50001
+    headers:
+      Host: nuclear.us.kg
 proxy-groups:
 - name: PROXIES
   type: select
@@ -57,6 +95,9 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - zxdd
   - 🌐 其他地区 (Other) 02 - zxdd
   - 🌐 其他地区 (Other) 03 - zxdd
+  - 🌐 其他地区 (Other) 04 - zxdd
+  - 🌐 其他地区 (Other) 05 - zxdd
+  - 🌐 其他地区 (Other) 06 - zxdd
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -65,5 +106,8 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - zxdd
   - 🌐 其他地区 (Other) 02 - zxdd
   - 🌐 其他地区 (Other) 03 - zxdd
+  - 🌐 其他地区 (Other) 04 - zxdd
+  - 🌐 其他地区 (Other) 05 - zxdd
+  - 🌐 其他地区 (Other) 06 - zxdd
 rules:
 - MATCH,PROXIES
