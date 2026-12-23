@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇿 NZ 01 - zxdd"
+        "🇳🇿 NZ 01 - zxdd",
+        "🇳🇿 NZ 02 - zxdd",
+        "🇳🇿 NZ 03 - zxdd",
+        "🇳🇿 NZ 04 - zxdd"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇿 NZ 01 - zxdd"
+        "🇳🇿 NZ 01 - zxdd",
+        "🇳🇿 NZ 02 - zxdd",
+        "🇳🇿 NZ 03 - zxdd",
+        "🇳🇿 NZ 04 - zxdd"
       ],
       "url": "https://www.google.com/generate_204"
     },

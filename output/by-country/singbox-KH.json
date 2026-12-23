@@ -6,14 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇭 KH 01 - zxdd"
+        "🇰🇭 KH 01 - zxdd",
+        "🇰🇭 KH 02 - zxdd",
+        "🇰🇭 KH 03 - zxdd"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇭 KH 01 - zxdd"
+        "🇰🇭 KH 01 - zxdd",
+        "🇰🇭 KH 02 - zxdd",
+        "🇰🇭 KH 03 - zxdd"
       ],
       "url": "https://www.google.com/generate_204"
     },

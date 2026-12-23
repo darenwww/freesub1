@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇸 RS 01 - zxdd"
+        "🇷🇸 RS 01 - zxdd",
+        "🇷🇸 RS 02 - zxdd",
+        "🇷🇸 RS 03 - zxdd",
+        "🇷🇸 RS 04 - zxdd",
+        "🇷🇸 RS 05 - zxdd"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇸 RS 01 - zxdd"
+        "🇷🇸 RS 01 - zxdd",
+        "🇷🇸 RS 02 - zxdd",
+        "🇷🇸 RS 03 - zxdd",
+        "🇷🇸 RS 04 - zxdd",
+        "🇷🇸 RS 05 - zxdd"
       ],
       "url": "https://www.google.com/generate_204"
     },
