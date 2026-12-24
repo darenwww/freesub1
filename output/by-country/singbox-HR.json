@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇭🇷 HR 01 - zxdd",
+        "🇭🇷 HR 02 - zxdd",
+        "🇭🇷 HR 03 - zxdd",
+        "🇭🇷 HR 04 - zxdd",
+        "🇭🇷 HR 05 - zxdd"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇭🇷 HR 01 - zxdd",
+        "🇭🇷 HR 02 - zxdd",
+        "🇭🇷 HR 03 - zxdd",
+        "🇭🇷 HR 04 - zxdd",
+        "🇭🇷 HR 05 - zxdd"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
