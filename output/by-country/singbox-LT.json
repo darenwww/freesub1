@@ -6,14 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇨 SC 01 - zxdd"
+        "🇱🇹 LT 01 - zxdd",
+        "🇱🇹 LT 02 - zxdd",
+        "🇱🇹 LT 03 - zxdd"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇨 SC 01 - zxdd"
+        "🇱🇹 LT 01 - zxdd",
+        "🇱🇹 LT 02 - zxdd",
+        "🇱🇹 LT 03 - zxdd"
       ],
       "url": "https://www.google.com/generate_204"
     },
