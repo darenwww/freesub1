@@ -16,27 +16,31 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 02 - zxdd
-  type: vmess
-  server: 158.173.18.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 203.57.51.177
+  port: 8443
+  uuid: cc6d1712-d08a-4462-b468-772f3aa772d9
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 203.57.51.177
 - name: 🇦🇺 澳大利亚 (Australia) 03 - zxdd
-  type: vmess
-  server: 158.173.18.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 203.57.51.177
+  port: 8443
+  uuid: cc6d1712-d08a-4462-b468-772f3aa772d9
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 203.57.51.177
 - name: 🇦🇺 澳大利亚 (Australia) 04 - zxdd
   type: vmess
   server: 158.173.18.8
@@ -60,19 +64,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 06 - zxdd
-  type: vless
-  server: 203.57.51.177
-  port: 8443
-  uuid: cc6d1712-d08a-4462-b468-772f3aa772d9
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 203.57.51.177
-- name: 🇦🇺 澳大利亚 (Australia) 07 - zxdd
   type: vmess
   server: 158.173.18.208
   port: 1270
@@ -82,21 +73,32 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 158.173.18.208
-- name: 🇦🇺 澳大利亚 (Australia) 08 - zxdd
+  servername: ''
+- name: 🇦🇺 澳大利亚 (Australia) 07 - zxdd
   type: ss
   server: 158.173.18.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇦🇺 澳大利亚 (Australia) 09 - zxdd
+- name: 🇦🇺 澳大利亚 (Australia) 08 - zxdd
   type: ss
   server: 158.173.18.209
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇦🇺 澳大利亚 (Australia) 09 - zxdd
+  type: vmess
+  server: 158.173.18.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 10 - zxdd
   type: vmess
   server: 158.173.18.8
@@ -110,7 +112,7 @@ proxies:
   servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 11 - zxdd
   type: vmess
-  server: 158.173.18.8
+  server: 158.173.18.208
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -118,10 +120,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇦🇺 澳大利亚 (Australia) 12 - zxdd
   type: ss
-  server: 158.173.18.9
+  server: 158.173.18.209
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=

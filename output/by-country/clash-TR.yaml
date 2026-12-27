@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - zxdd
   type: vmess
-  server: 168.222.66.15
-  port: 11371
+  server: 168.222.66.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -16,6 +16,13 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 02 - zxdd
+  type: ss
+  server: 168.222.66.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 03 - zxdd
   type: vless
   server: 104.17.148.22
   port: 8443
@@ -29,7 +36,21 @@ proxies:
     path: /
     headers:
       Host: tr63.msi-tech.ir
-- name: 🇹🇷 土耳其 (Turkey) 03 - zxdd
+- name: 🇹🇷 土耳其 (Turkey) 04 - zxdd
+  type: vless
+  server: 104.17.148.22
+  port: 8443
+  uuid: 06f8e342-d637-490e-9cb4-f47e2a53563e
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: tr63.msi-tech.ir
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: tr63.msi-tech.ir
+- name: 🇹🇷 土耳其 (Turkey) 05 - zxdd
   type: vmess
   server: 168.222.66.17
   port: 1270
@@ -40,13 +61,22 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇷 土耳其 (Turkey) 04 - zxdd
+- name: 🇹🇷 土耳其 (Turkey) 06 - zxdd
   type: ss
-  server: 168.222.66.9
+  server: 168.222.66.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇹🇷 土耳其 (Turkey) 07 - zxdd
+  type: vless
+  server: bg.puflino.com
+  port: 443
+  uuid: a7c21f9e-dc40-4fbe-a805-ba20e5f8c6c9
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: bg.guildharbor.net
 proxy-groups:
 - name: PROXIES
   type: select
@@ -56,6 +86,9 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 02 - zxdd
   - 🇹🇷 土耳其 (Turkey) 03 - zxdd
   - 🇹🇷 土耳其 (Turkey) 04 - zxdd
+  - 🇹🇷 土耳其 (Turkey) 05 - zxdd
+  - 🇹🇷 土耳其 (Turkey) 06 - zxdd
+  - 🇹🇷 土耳其 (Turkey) 07 - zxdd
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -65,5 +98,8 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 02 - zxdd
   - 🇹🇷 土耳其 (Turkey) 03 - zxdd
   - 🇹🇷 土耳其 (Turkey) 04 - zxdd
+  - 🇹🇷 土耳其 (Turkey) 05 - zxdd
+  - 🇹🇷 土耳其 (Turkey) 06 - zxdd
+  - 🇹🇷 土耳其 (Turkey) 07 - zxdd
 rules:
 - MATCH,PROXIES
