@@ -13,33 +13,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: germanyhetz.onlineblog.ir
-- name: 🇺🇸 美国 (United States) 02 (家宽) - zxdd
-  type: vless
-  server: 104.21.66.69
-  port: 443
-  uuid: 3e622f73-d655-4d71-911a-d8b9b2a57e98
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: god.vahidedr.workers.dev
-  network: ws
-  ws-opts:
-    path: /?ed=2048
-    headers:
-      Host: god.vahidedr.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇺🇸 美国 (United States) 01 (家宽) - zxdd
-  - 🇺🇸 美国 (United States) 02 (家宽) - zxdd
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇺🇸 美国 (United States) 01 (家宽) - zxdd
-  - 🇺🇸 美国 (United States) 02 (家宽) - zxdd
 rules:
 - MATCH,PROXIES

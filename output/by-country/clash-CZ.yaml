@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇨🇿 CZ 01 - zxdd
   type: vless
-  server: arubcheck2.footballfantasyforum.com
+  server: 81.2.237.88
   port: 8443
   uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
   udp: true
@@ -14,14 +14,16 @@ proxies:
   skip-cert-verify: true
   servername: arubcheck2.footballfantasyforum.com
 - name: 🇨🇿 CZ 02 - zxdd
-  type: vless
-  server: arubcheck2.footballfantasyforum.com
-  port: 8443
-  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
+  type: vmess
+  server: 91.146.124.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: arubcheck2.footballfantasyforum.com
+  servername: 91.146.124.8
 - name: 🇨🇿 CZ 03 - zxdd
   type: vless
   server: arubcheck2.footballfantasyforum.com
@@ -33,7 +35,7 @@ proxies:
   servername: arubcheck2.footballfantasyforum.com
 - name: 🇨🇿 CZ 04 - zxdd
   type: vless
-  server: 81.2.237.88
+  server: arubcheck2.footballfantasyforum.com
   port: 8443
   uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
   udp: true
@@ -41,24 +43,31 @@ proxies:
   skip-cert-verify: true
   servername: arubcheck2.footballfantasyforum.com
 - name: 🇨🇿 CZ 05 - zxdd
+  type: vless
+  server: 81.2.237.88
+  port: 8443
+  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: arubcheck2.footballfantasyforum.com
+- name: 🇨🇿 CZ 06 - zxdd
   type: ss
   server: 152.233.16.130
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇿 CZ 06 - zxdd
-  type: vmess
-  server: 91.146.124.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇨🇿 CZ 07 - zxdd
+  type: vless
+  server: arubcheck2.footballfantasyforum.com
+  port: 8443
+  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 91.146.124.8
-- name: 🇨🇿 CZ 07 - zxdd
+  servername: arubcheck2.footballfantasyforum.com
+- name: 🇨🇿 CZ 08 - zxdd
   type: vless
   server: arubcheck2.footballfantasyforum.com
   port: 8443
@@ -79,6 +88,7 @@ proxy-groups:
   - 🇨🇿 CZ 05 - zxdd
   - 🇨🇿 CZ 06 - zxdd
   - 🇨🇿 CZ 07 - zxdd
+  - 🇨🇿 CZ 08 - zxdd
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -91,5 +101,6 @@ proxy-groups:
   - 🇨🇿 CZ 05 - zxdd
   - 🇨🇿 CZ 06 - zxdd
   - 🇨🇿 CZ 07 - zxdd
+  - 🇨🇿 CZ 08 - zxdd
 rules:
 - MATCH,PROXIES
